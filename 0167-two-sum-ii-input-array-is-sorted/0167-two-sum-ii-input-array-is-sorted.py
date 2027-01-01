@@ -7,7 +7,7 @@ class Solution:
             sum=numbers[left]+numbers[right]
 
             if sum==target:
-                return [left+1,right+1]
+                return [left+1,right+1]#1-indexed array
             elif sum<target:
                 left+=1
             else:
