@@ -5,7 +5,7 @@ class Solution {
         while(i<j){
             int sum=numbers[i]+numbers[j];
             if(sum==target){
-                return new int[]{i+1,j+1};
+                return new int[]{i+1,j+1};//1-indexed array
             }
             else if(sum<target){
             i++;
