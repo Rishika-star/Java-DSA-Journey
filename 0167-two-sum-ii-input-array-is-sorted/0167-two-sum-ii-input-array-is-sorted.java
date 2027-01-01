@@ -5,21 +5,15 @@ class Solution {
         while(i<j){
             int sum=numbers[i]+numbers[j];
             if(sum==target){
-                return new int[]{i+1,j+1};//1-indexed array
-                //normal index return nhi krna not 0 based
+                return new int[]{i+1,j+1};
             }
-            if(sum<target){
-                i++;
-
+            else if(sum<target){
+            i++;
             }
             else if(sum>target){
                 j--;
             }
         }
-       return new int[]{-1, -1};
+        return new int[]{-1,-1};
     }
 }
-
-// Synced seamlessly with LeetHub Pro
-// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
-// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
