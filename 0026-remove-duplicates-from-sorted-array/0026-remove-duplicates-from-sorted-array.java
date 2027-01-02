@@ -18,3 +18,9 @@ class Solution {
     }
   
 }
+/*nums[0] nums[1] ki jgh 0 and 1 likha Kyunki officer aur cm variables hain jo array ke indexes store karte hain, array ke elements nahi. */
+
+/*
+ continue current loop iteration ko wahi stop karke next iteration par bhej deta hai.
+Matlab neeche wala unique element ka code execute nahi hoga.
+ */
