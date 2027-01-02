@@ -24,3 +24,7 @@ class Solution {
  continue current loop iteration ko wahi stop karke next iteration par bhej deta hai.
 Matlab neeche wala unique element ka code execute nahi hoga.
  */
+ /*
+ TC-O(n)
+ SC-O(1)
+  */
